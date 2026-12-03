@@ -1,0 +1,19 @@
+LINUX COMMAND OUTPUTS
+Student: Tanmay Maheshwari
+
+1. Command: ls -la ~
+
+This command lists files and folders in the home directory,
+including hidden files and permissions.
+
+2. Command: ps aux | head -10
+
+This command displays the first 10 lines of running processes.
+
+3. Command: df -h
+
+This command displays disk space usage in human-readable format.
+
+4. Command: free -h
+
+This command displays total, used and available memory.
